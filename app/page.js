@@ -4,6 +4,7 @@ import Faq from "@/components/Faq";
 import CTASection from "@/components/CTASection";
 import RelatedLinks from "@/components/RelatedLinks";
 import IndianaMap from "@/components/IndianaMap";
+import HeroVideo from "@/components/HeroVideo";
 import { SITE, CITIES, SITUATIONS, FAQ } from "@/lib/config";
 import { meta } from "@/lib/seo";
 
@@ -23,7 +24,7 @@ export default function Home() {
     <main id="main">
       <section className="hero">
         <div className="wrap hero-grid">
-          <div>
+          <div className="hero-copy">
             <span className="rating-chip"><span className="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span> Rated {SITE.rating}/5 by {SITE.ratingCount}+ Indiana homeowners</span>
             <h1>Sell your Indiana house <span className="accent">fast for cash</span>, on your timeline.</h1>
             <p className="lead">No repairs. No agents. No fees. Get a fair, no obligation cash offer in 24 hours and close in as little as 7 days. We buy houses in any condition across Indianapolis, Fort Wayne, South Bend, Kokomo, and Anderson.</p>
@@ -46,6 +47,7 @@ export default function Home() {
             <span className="form-badge">&#9733; {SITE.rating} from {SITE.ratingCount}+ reviews</span>
             <GHLLeadForm card />
           </div>
+          <HeroVideo />
         </div>
       </section>
 
